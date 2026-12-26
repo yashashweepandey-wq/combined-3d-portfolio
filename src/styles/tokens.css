@@ -1,0 +1,75 @@
+/* Design Tokens — Fusion of Guides 1 (Sketchbook), 2 (Oxblood Glass), and 3 (Blazer Blue/Black/White) */
+:root {
+  /* Dark Studio & Oxblood (Guide 2) */
+  --bg-void: #050304;
+  --bg-page: #07080c;
+  --bg-ink: #0a0b0f;
+  --bg-panel: #11141b;
+  --ox-deep: #6e0a12;
+  --ox-mid: #8c0f1a;
+  --ox-accent: #b3202c;
+  --text-warm: #ede6df;
+
+  /* Crisp Light & Blazer Blue (Guide 3) */
+  --white: #ffffff;
+  --text-light: #f4f4f2;
+  --text-dim: #9a9ca3;
+  --blue-main: #84afe5;
+  --blue-bright: #8fbaf0;
+  --blue-light: #a3c4f1;
+  --blue-mid: #4f88d8;
+  --blue-deep: #2f66b8;
+
+  /* Sketchbook Paper & Graphite (Guide 1) */
+  --paper: #f7f4ee;
+  --graphite: #161618;
+  --graphite-soft: #4e4e56;
+
+  /* Glassmorphism (Guide 2) */
+  --glass-bg: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.085) 0%,
+    rgba(255, 255, 255, 0.025) 50%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-border-top: rgba(255, 255, 255, 0.42);
+  --glass-shadow: 0 28px 60px -24px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.34);
+
+  /* Typography */
+  --font-giant: 'Anton', Impact, sans-serif;
+  --font-serif: 'Newsreader Variable', Georgia, serif;
+  --font-accent: 'Fraunces Variable', Georgia, serif;
+  --font-sans: 'Inter Tight Variable', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --font-script: 'Mrs Saint Delafield', cursive;
+
+  /* Radii & Spacing */
+  --radius-glass: 22px;
+  --radius-pill: 999px;
+  --container-w: min(1320px, 92vw);
+  --header-h: 72px;
+
+  /* Transitions */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Optional Sketchbook aesthetic mode (Guide 1) toggled from the top bar */
+body.mode-sketch {
+  --bg-void: #f5f2eb;
+  --bg-page: #f5f2eb;
+  --bg-ink: #efeae0;
+  --bg-panel: #ffffff;
+  --text-light: #161618;
+  --text-warm: #161618;
+  --text-dim: #52525b;
+  --blue-main: #2f66b8;
+  --blue-light: #1e4280;
+  --ox-deep: #6e0a12;
+  --ox-accent: #8c0f1a;
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --glass-border: rgba(22, 22, 24, 0.24);
+  --glass-border-top: rgba(22, 22, 24, 0.48);
+  --glass-shadow: 6px 6px 0px rgba(22, 22, 24, 0.9);
+}
